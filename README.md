@@ -101,13 +101,10 @@ cargo build --release
 target/release/rustyx.exe
 ```
 
-Для запуска выполни:
+Для запуска перейди в папку **target/release/rustyx.exe**
+Также можно запустить файл создав ярлык на рабочем столе.
 
-```powershell
-.\target\release\rustyx.exe
-```
 
-Также можно запустить файл напрямую или создать ярлык на рабочем столе.
 
 ## Хранение данных
 
@@ -139,3 +136,14 @@ target/release/rustyx.exe
 ## Лицензия
 
 Проект распространяется под лицензией [MIT](LICENSE).
+
+
+
+
+
+
+
+
+
+
+MADE BY SEVENKAYRO
