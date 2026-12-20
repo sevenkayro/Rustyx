@@ -29,6 +29,6 @@ cargo build --release
 .\target\release\rustyx.exe
 ```
 После первой сборки готовый `.exe` появится по пути:
-`C:\Users\SWW\Documents\Rustyx\target\release\rustyx.exe`
+`C:\Users\Your_User\Documents\Rustyx\target\release\rustyx.exe`
 
 Его можно вынести ярлыком на рабочий стол или закрепить на панели задач — он не требует установки и запускается напрямую.
