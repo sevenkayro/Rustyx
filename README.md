@@ -113,7 +113,19 @@ target/release/rustyx.exe
 Для запуска перейди в папку **target/release/rustyx.exe**
 Также можно запустить файл создав ярлык на рабочем столе.
 
+## Как собрать .exe через run_rustyx.bat
 
+#### Открой папку Rustyx > пкм > открыть в терминале
+
+#### Выполни команду 
+```text
+cargo build --release
+```
+### Путь к готовому .ехе файлу
+
+```text
+Rustyx\target\release\rustyx.exe
+```
 
 ## Хранение данных
 
