@@ -39,7 +39,9 @@
 ## Сборка из исходного кода
 
 ### 1. Клонирование репозитория
-
+```bash
+git clone https://github.com/sevenkayro/Rusty.git
+```
 ### 1.1. Установка Rust и Cargo
 
 ```bash
