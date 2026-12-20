@@ -1,1 +1,5 @@
 /target/
+*.log
+build_log.txt
+rustyx_log.txt
+rustyx.db
