@@ -35,21 +35,17 @@
 - Windows 10 или Windows 11.
 - Microsoft Edge WebView2 Runtime.
 - Rust и Cargo для сборки из исходного кода.
-- Подключение к интернету для загрузки зависимостей при первой сборке.
 
 ## Сборка из исходного кода
 
-### 1.1 Установка Rust 
+### 1 Клонирование репозитория
+
+### 1.1 Установка Rust и Cargo
 
 ```bash
 winget install Rustlang.Rustup
 ```
 
-### 1 Клонирование репозитория
-
-```bash
-git clone https://github.com/sevenkayro/Rusty.git
-```
 
 ### 2 Переход в папку проекта
 
