@@ -42,9 +42,9 @@
 
 ## Скачать
 
-Готовые сборки браузера будут доступны на странице GitHub Releases.
+Готовая версия уже доступна:
 
-[Скачать последнюю версию Rustyx](https://github.com/sevenkayro/Rustyx/releases/latest).
+[Скачать последнюю версию Rustyx](https://github.com/sevenkayro/Rustyx/releases/latest)
 
 ## Сборка из исходного кода
 
