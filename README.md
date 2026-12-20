@@ -22,7 +22,7 @@
 - `F12` — DevTools
 
 ## Как собрать и запустить (установка)
-Открой PowerShell в папке `C:\Users\SWW\Documents\Rustyx` (или просто запусти `run_rustyx.bat`):
+Открой PowerShell в папке `C:\Users\Your_User\Documents\Rustyx` (или просто запусти `run_rustyx.bat`):
 ```powershell
 cd C:\Users\SWW\Documents\Rustyx
 cargo build --release
